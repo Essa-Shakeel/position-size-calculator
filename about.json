@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Sizes the position so a stop-out loses exactly your chosen percent of the account",
+    "Works for long and short trades; the side comes from the stop price",
+    "Shows position value, share of account, dollar risk and reward:risk",
+    "Optional whole-share or fractional-share sizing",
+    "Half-Kelly sizing from your win rate and payoff ratio, with a warning on oversized positions"
+  ],
+  "how": "Risk budget is `account x risk % / 100`. Shares are `budget / |entry - stop|`, rounded down. Reward:risk is `|target - entry| / |entry - stop|`. Kelly is `f* = W - (1 - W) / R`, and half-Kelly is `f* / 2`.",
+  "topics": ["position-sizing", "risk-management", "trading", "kelly-criterion"]
+}

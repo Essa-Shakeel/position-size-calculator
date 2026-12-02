@@ -1,0 +1,14 @@
+{
+  "name": "position-size-calculator",
+  "version": "1.0.0",
+  "description": "Size every trade by risk, not gut feel: shares, dollar risk, R:R and Kelly.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/position-size-calculator/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
